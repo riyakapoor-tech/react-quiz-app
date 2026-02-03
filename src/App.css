@@ -1,0 +1,50 @@
+*{
+  margin:auto;
+ 
+}  
+body{
+  width:auto;
+  background-image: linear-gradient(#d1cddc,#667895)
+}
+.container{
+  margin-top:150px;
+  background-color: rgb(183, 240, 240);
+  display:flex;
+  flex-direction: column;
+  gap:10px;
+  padding:30px 30px;
+  border-radius:8px;
+  width: 400px;
+}
+
+.container hr{
+  height: 4px;
+  color: black;
+  
+}
+.container ul li{
+  display: flex;
+  font-size:22px;
+  align-items: center;
+  border: 2px solid black;
+  height:60px;
+  width:100%;
+  justify-content: center;
+  margin-bottom:20px;
+  
+  cursor: pointer;
+}
+.index{
+  cursor: pointer;
+  
+  width:100px;
+}
+.container ul{
+  width:75%;
+}
+.correct{
+  background-color: green;
+}
+.wrong{
+  background-color: red;
+}
